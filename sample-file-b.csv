@@ -1,5 +1,5 @@
-Email,Name,Salary
-alice@example.com,Alice Smith,95000
-bob@example.com,Bob Jones,82000
-eve@example.com,Eve Davis,78000
-frank@example.com,Frank Miller,91000
+ID,Label,Value
+rec-001,Record 1,100
+rec-002,Record 2,200
+rec-005,Record 5,500
+rec-006,Record 6,600

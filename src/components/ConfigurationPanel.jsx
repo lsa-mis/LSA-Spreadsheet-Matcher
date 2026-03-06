@@ -73,6 +73,9 @@ export function ConfigurationPanel({
           <label className="mb-2 block text-sm font-medium text-slate-300">
             Merge Conflict Strategy
           </label>
+          <p className="mb-2 text-xs text-slate-500">
+            When a row exists in both files with different values, choose how to resolve. &quot;Combine&quot; produces &quot;Value A | Value B&quot;—avoid for name columns.
+          </p>
           <select
             value={mergeStrategy}
             onChange={(e) => onMergeStrategyChange(e.target.value)}

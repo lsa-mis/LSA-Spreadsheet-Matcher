@@ -1,5 +1,5 @@
-Email,Name,Department
-alice@example.com,Alice Smith,Engineering
-bob@example.com,Bob Jones,Sales
-carol@example.com,Carol White,Engineering
-dave@example.com,Dave Brown,Marketing
+ID,Label,Category
+rec-001,Record 1,Group A
+rec-002,Record 2,Group B
+rec-003,Record 3,Group A
+rec-004,Record 4,Group C
